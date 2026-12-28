@@ -1,0 +1,6 @@
+// Top-level build file for ScreenTextReader.
+// Compatible with Android Studio, Gradle CLI, and AndroidIDE / Code on the Go (AGP 8.6.1, JDK 17+).
+plugins {
+    id 'com.android.application' version '8.6.1' apply false
+    id 'org.jetbrains.kotlin.android' version '1.9.24' apply false
+}

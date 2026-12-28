@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScreenTextReader</string>
+    <string name="app_subtitle">Extract text from images instantly.</string>
+
+    <string name="btn_select_image">Select Image</string>
+    <string name="btn_copy_text">Copy Text</string>
+    <string name="btn_clear">Clear</string>
+
+    <string name="preview_placeholder_title">No image selected</string>
+    <string name="preview_placeholder_subtitle">Choose a photo or screenshot to scan for text</string>
+    <string name="cd_app_icon">ScreenTextReader icon</string>
+    <string name="cd_selected_image">Selected image preview</string>
+    <string name="cd_placeholder_icon">Image placeholder</string>
+    <string name="cd_status_icon">Recognition status</string>
+
+    <string name="section_extracted_text">Extracted Text</string>
+    <string name="extracted_text_placeholder">Recognized text will appear here after you select an image.</string>
+    <plurals name="text_stats_words">
+        <item quantity="one">%1$d word • %2$d chars</item>
+        <item quantity="other">%1$d words • %2$d chars</item>
+    </plurals>
+
+    <!-- Status Messages -->
+    <string name="status_ready">Ready — select an image to extract text.</string>
+    <string name="status_loading_image">Loading selected image…</string>
+    <string name="status_recognizing">Recognizing text…</string>
+    <string name="status_cancelled">Image selection cancelled.</string>
+    <string name="status_no_text">No readable text detected. Try a clearer, higher-contrast image.</string>
+    <plurals name="status_success_words">
+        <item quantity="one">Done — %1$d word extracted.</item>
+        <item quantity="other">Done — %1$d words extracted.</item>
+    </plurals>
+    <string name="status_error_unsupported">This file format is not supported. Please pick a JPG, PNG, or WebP image.</string>
+    <string name="status_error_unreadable">Unable to open the selected image. It may be corrupted or inaccessible.</string>
+    <string name="status_error_memory">This image is too large to process in memory. Try a smaller image.</string>
+    <string name="status_error_picker_unavailable">No gallery or file picker app is available on this device.</string>
+    <string name="status_error_ocr_failed">Text recognition failed: %1$s</string>
+    <string name="status_error_unknown">unexpected error</string>
+
+    <!-- Clipboard -->
+    <string name="clipboard_label">Extracted Text</string>
+    <string name="msg_copied">Text copied to clipboard.</string>
+    <string name="msg_nothing_to_copy">No extracted text to copy yet.</string>
+    <string name="msg_cleared">Cleared image and extracted text.</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="brand_primary">#1D4ED8</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#DBEAFE</color>
+    <color name="brand_on_primary_container">#1E3A8A</color>
+    <color name="brand_secondary">#0F766E</color>
+    <color name="brand_on_secondary">#FFFFFF</color>
+
+    <!-- Surfaces -->
+    <color name="surface_background">#F4F7FB</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_inset">#EDF2F8</color>
+    <color name="surface_stroke">#CBD5E1</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_hint">#64748B</color>
+
+    <!-- Status Pills -->
+    <color name="status_idle_bg">#E2E8F0</color>
+    <color name="status_idle_fg">#334155</color>
+
+    <color name="status_processing_bg">#DBEAFE</color>
+    <color name="status_processing_fg">#1E40AF</color>
+
+    <color name="status_success_bg">#CCFBF1</color>
+    <color name="status_success_fg">#115E59</color>
+
+    <color name="status_warning_bg">#FEF3C7</color>
+    <color name="status_warning_fg">#92400E</color>
+
+    <color name="status_error_bg">#FEE2E2</color>
+    <color name="status_error_fg">#991B1B</color>
+
+    <!-- Launcher Icon -->
+    <color name="ic_launcher_bg_start">#1D4ED8</color>
+    <color name="ic_launcher_bg_end">#0F766E</color>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding_horizontal">16dp</dimen>
+    <dimen name="screen_padding_vertical">16dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="inner_corner_radius">12dp</dimen>
+    <dimen name="button_corner_radius">14dp</dimen>
+    <dimen name="section_spacing">14dp</dimen>
+    <dimen name="preview_height">210dp</dimen>
+    <dimen name="text_area_min_height">180dp</dimen>
+</resources>
