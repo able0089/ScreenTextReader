@@ -4,6 +4,8 @@
 
 Select any photo or screenshot from your gallery to extract readable text on-device while preserving line breaks and paragraph structure.
 
+> **Direct APK Download:** [ScreenTextReader-v1.0.0-debug.apk](https://github.com/able0089/ScreenTextReader/raw/main/apk/ScreenTextReader-v1.0.0-debug.apk) (48.4 MB, Android 6.0+, SHA-256: `651eb49fae5cb9fd55146f5159f70bbc52899c5041e577310ac9a66e68dd02db`)
+
 - **Package name:** `com.abel.screentextreader`
 - **Minimum SDK:** API 23 (Android 6.0 Marshmallow)
 - **Compile / Target SDK:** API 35 (Android 15)
